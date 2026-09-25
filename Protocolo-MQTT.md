@@ -6,16 +6,14 @@ Packet Tracer no trae una librería MQTT "real"; implementa el protocolo a trav�
 
 Cada nodo publica bajo un espacio de nombres jerárquico por región y por embalse:
 
-sabanacentro/<Embalse>/datos -> JSON con las 3 variables + metadata
-sabanacentro/<Embalse>/agua_pct -> valor individual (nivel)
-sabanacentro/<Embalse>/humedad_pct -> valor individual
-sabanacentro/<Embalse>/temp_c -> valor individual
+| Topic | Contenido |
+|---|---|
+| `sabanacentro/<Embalse>/datos` | JSON con las 3 variables + metadata |
+| `sabanacentro/<Embalse>/agua_pct` | Valor individual (nivel) |
+| `sabanacentro/<Embalse>/humedad_pct` | Valor individual |
+| `sabanacentro/<Embalse>/temp_c` | Valor individual |
 
-
-El tablero de las autoridades se suscribe con un wildcard a todo el árbol de la región:
-
-mqttclient.subscribe("sabanacentro/#")
-
+El tablero de las autoridades se suscribe con un wildcard a todo el árbol de la región, usando `mqttclient.subscribe("sabanacentro/#")`.
 
 Esto significa que, si mañana se agregan `Gateway-Neusa` o `Gateway-Sisga`, el tablero **no necesita ningún cambio**: el wildcard `#` ya los va a recoger automáticamente en cuanto empiecen a publicar.
 
@@ -38,12 +36,15 @@ El topic `.../datos` lleva un JSON compacto, por ejemplo:
 5. **PUBLISH** — cada 15 segundos, Gateway-Tomine publica el JSON de `.../datos` y, además, cada variable por separado.
 6. El broker reenvía (o, en este caso, registra y sirve vía HTTP) esos datos a quien esté suscrito.
 
-Todo este flujo se puede auditar en vivo desde la consola de cualquiera de los dos extremos, sin necesidad de abrir el panel de Simulación:
+## Cómo auditar el flujo en vivo
 
-mqttbroker display-all-events # en Broker-PlataformaIoT
-mqttclient display-all-events # en Tablero-Autoridades (incluye el CONNECT/SUBSCRIBE)
-mqttclient display-all-messages # en Tablero-Autoridades (solo los PUBLISH recibidos)
+Todo esto se puede verificar desde la consola de cualquiera de los dos extremos, sin necesidad de abrir el panel de Simulación:
 
+| Comando | Dónde se ejecuta | Qué muestra |
+|---|---|---|
+| `mqttbroker display-all-events` | Broker-PlataformaIoT | Todo el historial: conexiones, suscripciones y publicaciones |
+| `mqttclient display-all-events` | Tablero-Autoridades | Incluye el CONNECT y el SUBSCRIBE del propio cliente |
+| `mqttclient display-all-messages` | Tablero-Autoridades | Solo los PUBLISH recibidos |
 
 ## Por qué el gateway publica y no "reporta" directo al tablero
 
