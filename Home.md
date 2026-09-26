@@ -12,7 +12,7 @@ Documentación técnica del ejercicio de conectividad IoT desarrollado en Cisco 
 6. [Pruebas y validación](Pruebas-y-validacion)
 7. [Problemas encontrados y decisiones de diseño](Problemas-y-decisiones)
 8. [Conclusiones y trabajo futuro](Conclusiones)
-9. [Referencias de apoyo] (Referencias‐de‐apoyo)
+9. [Referencias de apoyo](Referencias-de-apoyo)
 
 ## Equipo
 
