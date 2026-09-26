@@ -29,7 +29,8 @@
 
 ## Captura de la topología en Packet Tracer
 
-![Topología completa de la red](topologia-completa.png)]
+<img width="1663" height="651" alt="image" src="https://github.com/user-attachments/assets/3905956a-42c2-48fb-934d-f13ee4f86570" />
+
 
 ## Inventario de dispositivos
 
