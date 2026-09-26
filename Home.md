@@ -18,9 +18,9 @@ Documentación técnica del ejercicio de conectividad IoT desarrollado en Cisco 
 
 | Integrante | Rol en este ejercicio |
 |---|---|
-| Sofy Alejandra Prada Murillo | Diseño inicial de la topología y configuración base del broker |
+| Sofy Alejandra Prada Murillo |  Depuración de la red, protocolo MQTT, tablero web y validación final |
 | David Carvajal Velandia | Apoyo en configuración de dispositivos y pruebas |
-| Juan Camilo Estevez | Depuración de la red, protocolo MQTT, tablero web y validación final |
+| Juan Camilo Estevez |Diseño inicial de la topología y configuración base del broker  |
 
 ## Archivos de la entrega
 
