@@ -27,7 +27,8 @@ Desde cualquier dispositivo conectado a la red (por ejemplo, el navegador del la
 
 ## Qué se ve
 
-![Tablero web mostrando datos de Tominé](tablero-web.png)
+<img width="945" height="481" alt="image" src="https://github.com/user-attachments/assets/6a396816-97fa-4ff0-8e90-6274d4496854" />
+
 
 Una tabla con una fila por embalse, mostrando nivel, caudal, temperatura y el número de muestra recibida (útil para confirmar visualmente que los datos siguen llegando y no se congelaron). Mientras un embalse no tenga datos publicados todavía, la tabla muestra "Esperando datos de los embalses..." en vez de una fila vacía o un error — así el tablero nunca se ve roto, solo pendiente de datos.
 
