@@ -5,13 +5,15 @@
 - **Ping de extremo a extremo:** desde Tablero-Autoridades hacia Broker-PlataformaIoT (`203.0.113.10`) — 4/4 paquetes exitosos, confirmando ruta cableada + WiFi funcionando en ambos sentidos.
 - **Tabla ARP en AP-Tomine:** confirma que Gateway-Tomine está correctamente asociado al punto de acceso.
 
-![Ping exitoso Tablero-Autoridades a Broker-PlataformaIoT](ping-broker.png)
+<img width="531" height="124" alt="image" src="https://github.com/user-attachments/assets/48a2a0ae-792d-4f4f-8d43-b36c150f851d" />
+
 
 ## Handshake MQTT
 
 Se validó con `mqttbroker display-all-events` en el broker que la secuencia completa ocurre en orden en cada arranque de la simulación: CONNECT, CONNACK, SUBSCRIBE (topic `sabanacentro/#`), SUBACK, y luego PUBLISH desde Gateway-Tomine repitiéndose cada 15 segundos.
 
-![mqttbroker display-all-events mostrando el handshake completo](broker-events.png)
+<img width="1636" height="527" alt="image" src="https://github.com/user-attachments/assets/4915929f-f4e2-4289-9c8e-e28feeb3566c" />
+
 
 ## Entrega de datos al tablero web
 
