@@ -29,7 +29,7 @@
 
 ## Captura de la topología en Packet Tracer
 
-![Topología completa de la red](topologia-completa.png)
+![Topología completa de la red](topologia-completa.png)]
 
 ## Inventario de dispositivos
 
